@@ -1,0 +1,12 @@
+streamlit
+opencv-python-headless
+numpy
+pandas
+tqdm
+reportlab
+pyyaml
+torch
+
+# NOTE: this list covers app.py, video_editor.py, and utils_basketball.py.
+# If pytorch_YOLOv4/ imports anything beyond the above (check demo.py /
+# demo_trt.py), add those packages here too before publishing.

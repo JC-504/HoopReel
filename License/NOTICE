@@ -1,0 +1,35 @@
+=========================================================================
+NOTICE file for use with, and corresponding to Section 4 of,
+the Apache License, Version 2.0,
+in this case for the HoopReel project.
+=========================================================================
+
+HoopReel is built on top of, and includes code derived from, the
+following Apache-licensed projects. Their original attribution notices
+are reproduced below as required by Section 4(d) of the Apache License,
+Version 2.0.
+
+-------------------------------------------------------------------------
+
+   This product includes software developed by
+   Tianxiaomo pytorch-YOLOv4
+   (https://github.com/Tianxiaomo/pytorch-YOLOv4)
+   Copyright (c) 2020. All rights reserved.
+
+-------------------------------------------------------------------------
+
+   This product includes software developed as part of the
+   AI_basketball_games_video_editor project
+   (<add the original repo URL here once confirmed>)
+   Copyright (c) <year> <original author name>.
+   Licensed under the Apache License, Version 2.0.
+
+-------------------------------------------------------------------------
+
+The contents of this NOTICE file are for informational purposes only
+and do not modify the License. See LICENSE-APACHE in this repository
+for the full text of the Apache License, Version 2.0 covering the
+components listed above.
+
+HoopReel's own original code and modifications are separately licensed
+— see LICENSE in this repository.
