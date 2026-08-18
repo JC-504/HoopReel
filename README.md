@@ -2,10 +2,13 @@
 
 AI-powered basketball video editor. Point it at game footage and it detects
 made/missed shots, cuts automatic highlight reels, and generates shooting
-stats (TXT / PDF / JSON / CSV), using a custom YOLOv4 detection pipeline.
+stats (TXT / PDF), using a custom YOLOv4 detection pipeline.
 
 <!-- Add a real screenshot or short GIF of the Streamlit UI here before publishing -->
-![HoopReel UI](images/)
+![HoopReel UI](images/game.png)
+![HoopReel UI](images/stats_sheet.png)
+![HoopReel UI](images/practice.png)
+![HoopReel UI](images/ui.png)
 
 ## Features
 
