@@ -5,6 +5,7 @@ made/missed shots, cuts automatic highlight reels, and generates shooting
 stats (TXT / PDF / JSON / CSV), using a custom YOLOv4 detection pipeline.
 
 <!-- Add a real screenshot or short GIF of the Streamlit UI here before publishing -->
+![HoopReel UI](images/)
 
 ## Features
 
